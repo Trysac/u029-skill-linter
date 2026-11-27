@@ -1,7 +1,6 @@
 # skill-linter
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-skill-linter)](https://pypi.org/project/trysac-skill-linter/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-skill-linter)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u029-skill-linter/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u029-skill-linter/actions/workflows/ci.yml)
 
 Lint agent skill folders (SKILL.md) against the Agent Skills format: frontmatter, name rules, description limits, trigger cues and broken links.
@@ -12,10 +11,12 @@ Agent skills are SKILL.md files whose frontmatter description decides when the m
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-skill-linter
+pip install "git+https://github.com/Trysac/u029-skill-linter"
 # or
-uv add trysac-skill-linter
+uv add "git+https://github.com/Trysac/u029-skill-linter"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
