@@ -49,6 +49,10 @@ CLI exit codes: 0 no errors (warnings only count with `--strict`), 1 errors (or 
 
 Limits: the frontmatter parser supports only `key: value` scalars, quoted strings, folded `>` and literal `|` blocks, and one indented level for `metadata`; other syntax is reported as S001. Inline links only; reference-style links are not checked. Findings stop at `max_findings`.
 
+## Agent skill
+
+`skill/skill-linter/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. It lets an agent lint a skill folder with rules S000 to S009 and fix the findings. It runs on its own, with no package install: the rules and fixes are in `references/rules.md` and `scripts/skill_lint.py` uses only the Python standard library. It reports the same findings as the package. Copy the folder into your agent's skills directory to use it.
+
 ## Why not markdownlint
 
 markdownlint checks Markdown style, not the triggering contract of an agent skill.
