@@ -11,7 +11,7 @@
 | mypy (strict) | Type checking; the package ships `py.typed`. |
 | pytest + pytest-cov | Test runner with coverage. |
 | gitleaks | Secret scanning locally and in CI. |
-| GitHub Actions + Dependabot | CI and dependency updates. |
+| GitHub Actions | CI. |
 
 Runtime dependencies: none. The package uses only the standard library.
 
